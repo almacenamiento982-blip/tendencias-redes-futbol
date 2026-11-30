@@ -1,235 +1,157 @@
 {
- "numero": 3,
- "fecha": "2026-11-23",
+ "numero": 4,
+ "fecha": "2026-11-30",
  "resumen": {
-  "es": "Esta semana funcionaron el viaje del camp contado en video, los momentos de hermanos en la cancha, los anuncios de compromisos universitarios, los retos y votaciones, y los anuncios de camps con ciudades.",
-  "en": "This week what worked were camp trips told in video, siblings on the pitch, college-commitment announcements, challenges and polls, and camp announcements with cities."
+  "es": "Esta semana funcionaron el diario de camps y clinics en el extranjero, los mensajes de gratitud de Thanksgiving, la foto oficial del grupo y la cuenta regresiva al próximo evento.",
+  "en": "This week what worked were diaries of camps and clinics abroad, Thanksgiving gratitude posts, the official group photo and the countdown to the next event."
  },
  "tendencias": [
   {
-   "es": "Viaje del camp a Europa",
-   "en": "Camp trip to Europe"
+   "es": "Diario del clinic en el extranjero",
+   "en": "Clinic diary abroad"
   },
   {
-   "es": "Hermanos en la misma cancha",
-   "en": "Siblings on the same pitch"
+   "es": "Gratitud y votación de Thanksgiving",
+   "en": "Thanksgiving gratitude and polls"
   },
   {
-   "es": "Compromisos universitarios",
-   "en": "College commitments"
+   "es": "Foto oficial del grupo",
+   "en": "Official group photo"
   },
   {
-   "es": "Retos y votaciones",
-   "en": "Challenges and polls"
-  },
-  {
-   "es": "Anuncio de camps con ciudades",
-   "en": "Camp announcement with cities"
+   "es": "Cuenta regresiva al próximo evento",
+   "en": "Countdown to the next event"
   }
  ],
  "replicar": {
   "Athletum": [
    {
-    "es": "Foto de hermanos entrenando juntos en la misma sesión.",
-    "en": "Photo of siblings training together in the same session."
+    "es": "Reel corto con la pregunta \"¿cuál es tu plato ideal después del entrenamiento?\" y respuestas de coaches.",
+    "en": "Short reel asking \"what's your ideal plate after training?\" with coaches' answers."
    },
    {
-    "es": "Carrusel con los jugadores del club que firmaron con universidades este año, con autorización de las familias.",
-    "en": "Carousel with club players who signed with colleges this year, with the families' authorization."
+    "es": "Foto del grupo completo de un entrenamiento con el nombre del programa.",
+    "en": "Photo of the whole group at a training session with the program name."
    }
   ],
   "Juve Miami": [
    {
-    "es": "Video corto de un grupo que viaja a un torneo, desde la salida hasta el primer partido.",
-    "en": "Short video of a group traveling to a tournament, from departure to the first match."
+    "es": "Carrusel de un fin de semana de torneo fuera de la ciudad, con una foto por día.",
+    "en": "Carousel of an out-of-town tournament weekend, one photo per day."
    },
    {
-    "es": "Carrusel de hermanos o familiares que juegan en el club, con autorización de las familias.",
-    "en": "Carousel of siblings or relatives playing at the club, with the families' authorization."
+    "es": "Carrusel de agradecimiento a familias, coaches y árbitros al cierre de la temporada.",
+    "en": "Thank-you carousel to families, coaches and referees at the end of the season."
    }
   ],
   "Juventus Camps": [
    {
-    "es": "Reel del primer día del viaje a Italy: llegada, estadio y reacciones, con autorización de las familias.",
-    "en": "Reel of the first day of the trip to Italy: arrival, stadium and reactions, with the families' authorization."
+    "es": "Carrusel diario del camp en Italy: primer día, estadio y cierre de la semana, con autorización de las familias.",
+    "en": "Daily carousel of the camp in Italy: first day, stadium and end-of-week wrap, with the families' authorization."
    },
    {
-    "es": "Carrusel con las sedes y fechas de los camps 2027 y el paso a paso para inscribirse.",
-    "en": "Carousel with 2027 camp venues and dates and the step-by-step to sign up."
+    "es": "Carrusel de cierre del camp con la cuenta regresiva a la próxima edición.",
+    "en": "Camp wrap-up carousel with the countdown to the next edition."
    }
   ]
  },
  "destacadas": [
   {
    "titulo": {
-    "es": "Viaje del camp a Europa",
-    "en": "Camp trip to Europe"
+    "es": "Diario del clinic en el extranjero",
+    "en": "Clinic diary abroad"
    },
-   "cuenta": "rmfcampsusa",
-   "enlace": "https://www.instagram.com/reel/DgD354toi9v/",
-   "likes": 7129,
-   "comentarios": 12,
-   "vistas": 101523
-  },
-  {
-   "titulo": {
-    "es": "Hermanos en la misma cancha",
-    "en": "Siblings on the same pitch"
-   },
-   "cuenta": "ecnlgirls",
-   "enlace": "https://www.instagram.com/p/DfyF4dHjAkc/",
-   "likes": 6687,
+   "cuenta": "arsenalsoccercamps",
+   "enlace": "https://www.instagram.com/p/DgGDEoFgnlq/",
+   "likes": 184,
    "comentarios": 3
   },
   {
    "titulo": {
-    "es": "Compromisos universitarios",
-    "en": "College commitments"
+    "es": "Gratitud y votación de Thanksgiving",
+    "en": "Thanksgiving gratitude and polls"
    },
-   "cuenta": "ecnlgirls",
-   "enlace": "https://www.instagram.com/p/Df516Cnmo01/",
-   "likes": 5682,
-   "comentarios": 15
+   "cuenta": "ecnlboys",
+   "enlace": "https://www.instagram.com/reel/DgN1VLwzbBS/",
+   "likes": 3661,
+   "comentarios": 19,
+   "vistas": 167813
   },
   {
    "titulo": {
-    "es": "Retos y votaciones",
-    "en": "Challenges and polls"
+    "es": "Foto oficial del grupo",
+    "en": "Official group photo"
    },
    "cuenta": "fcbayernpathway",
-   "enlace": "https://www.instagram.com/reel/Df2bdvlRonn/",
-   "likes": 6720,
-   "comentarios": 47,
-   "vistas": 348260
+   "enlace": "https://www.instagram.com/p/DgU99u_Ed-m/",
+   "likes": 7221,
+   "comentarios": 47
   },
   {
    "titulo": {
-    "es": "Anuncio de camps con ciudades",
-    "en": "Camp announcement with cities"
+    "es": "Cuenta regresiva al próximo evento",
+    "en": "Countdown to the next event"
    },
-   "cuenta": "barcaacademyus",
-   "enlace": "https://www.instagram.com/p/Df6R-T4gJzu/",
-   "likes": 911,
-   "comentarios": 7
+   "cuenta": "ecnlboys",
+   "enlace": "https://www.instagram.com/p/DgL-1p1lWX1/",
+   "likes": 3235,
+   "comentarios": 0
   }
  ],
  "auto": true,
  "tiktok": [
   {
-   "hashtag": "#whiletheyreoutpartyingbtw",
+   "hashtag": "#happythanksgiving",
    "tipo": {
     "es": "Formato",
     "en": "Format"
    },
    "que_es": {
-    "es": "\"Mientras ellos están de fiesta…\": video entrenando de noche o al amanecer, con ese texto en pantalla. Sigue subiendo.",
-    "en": "\"While they're out partying…\": a video training at night or at dawn, with that text on screen. Still rising."
+    "es": "Videos de la fecha de Thanksgiving; llegó al máximo a mitad de semana y ya va bajando.",
+    "en": "Thanksgiving videos; peaked mid-week and is already coming down."
    },
-   "vistas": 1588118,
+   "vistas": 331556650,
    "curva": [
     0,
-    35.8,
-    47.7,
-    59.8,
-    89.4,
+    13.5,
+    20.3,
+    46.7,
     100,
-    96.4
+    89.9,
+    44.7
    ]
   },
   {
-   "hashtag": "#missingsummer",
+   "hashtag": "#thanksgiving",
    "tipo": {
     "es": "Formato",
     "en": "Format"
    },
    "que_es": {
-    "es": "\"Extrañando el verano\": clips de verano con nostalgia. Subió fuerte al final de la semana.",
-    "en": "\"Missing summer\": nostalgic summer clips. It rose sharply at the end of the week."
+    "es": "Etiqueta general de la fecha, con muchísimas vistas; también baja tras el pico.",
+    "en": "General tag for the holiday, with huge views; also falling after the peak."
    },
-   "vistas": 1083278,
-   "curva": [
-    0.6,
-    0,
-    42.4,
-    50.3,
-    48,
-    56.6,
-    100
-   ]
-  },
-  {
-   "hashtag": "#summercamp",
-   "tipo": {
-    "es": "Camps",
-    "en": "Camps"
-   },
-   "que_es": {
-    "es": "Recuerdos de campamentos de verano: momentos divertidos, amigos y el último día. Bajó tras su punto más alto.",
-    "en": "Summer camp memories: fun moments, friends and the last day. It eased after its peak."
-   },
-   "vistas": 4503887,
+   "vistas": 3072423617,
    "curva": [
     0,
     12,
-    63.3,
+    21.6,
+    45.3,
     100,
-    89,
-    54.3,
-    48.8
-   ]
-  },
-  {
-   "hashtag": "#technique",
-   "tipo": {
-    "es": "Fútbol",
-    "en": "Soccer"
-   },
-   "que_es": {
-    "es": "Técnica explicada: un gesto o un ejercicio mostrado paso a paso.",
-    "en": "Technique explained: a move or drill shown step by step."
-   },
-   "vistas": 4475876,
-   "curva": [
-    82.3,
-    0,
-    6.3,
-    9,
-    100,
-    56.9,
-    61
-   ]
-  },
-  {
-   "hashtag": "#headstand",
-   "tipo": {
-    "es": "Reto",
-    "en": "Challenge"
-   },
-   "que_es": {
-    "es": "Reto de equilibrio: pararse de cabeza o de manos. Tuvo su punto más alto a mitad de semana.",
-    "en": "Balance challenge: headstands or handstands. It peaked mid-week."
-   },
-   "vistas": 4438391,
-   "curva": [
-    0,
-    23.7,
-    13.8,
-    31,
-    100,
-    96.7,
-    44.7
+    82.4,
+    26.1
    ]
   }
  ],
  "url": "https://almacenamiento982-blip.github.io/tendencias-redes-futbol/",
- "actualizado": "2026-11-23T12:34:18Z",
+ "actualizado": "2026-11-30T12:34:38Z",
  "act_txt": {
-  "es": "lun 23 nov, 7:34 a. m.",
-  "en": "Mon, Nov 23, 7:34 AM"
+  "es": "lun 30 nov, 7:34 a. m.",
+  "en": "Mon, Nov 30, 7:34 AM"
  },
  "prox_txt": {
-  "es": "lun 30 nov, 7:30 a. m.",
-  "en": "Mon, Nov 30, 7:30 AM"
+  "es": "lun 7 dic, 7:30 a. m.",
+  "en": "Mon, Dec 7, 7:30 AM"
  },
- "prox_iso": "2026-11-30T07:30"
+ "prox_iso": "2026-12-07T07:30"
 }
