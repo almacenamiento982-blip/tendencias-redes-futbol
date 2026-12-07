@@ -1,0 +1,112 @@
+{
+ "numero": 5,
+ "fecha": "2026-12-07",
+ "fecha_texto": {"es": "7 de diciembre", "en": "December 7"},
+ "actualizado": "2026-12-07T12:34:15Z",
+ "auto": true,
+ "resumen": {
+  "es": "Esta semana funcionaron el resumen del año estilo \"Wrapped\", el viaje rumbo al torneo, el día de fotos creativo y las visitas con la comunidad.",
+  "en": "This week what worked were the \"Wrapped\"-style year recap, the trip to the tournament, the creative photo day and community visits."
+ },
+ "tendencias": [
+  {
+   "titulo": {"es": "Resumen del año tipo Wrapped", "en": "Wrapped-style year recap"},
+   "origen": "tiktok",
+   "que_es": {
+    "es": "Carrusel o video corto que repasa el año de la academia con el formato del resumen anual de música, con un invitado sorpresa al final.",
+    "en": "Carousel or short video recapping the academy's year in the format of the yearly music recap, with a surprise guest at the end."
+   },
+   "dato": {
+    "es": "El carrusel \"2026 wrapped\" de US Youth Soccer tuvo 3,4 veces más me gusta de lo normal en esa cuenta, y #spotifywrapped y #wrapped están entre lo más visto en TikTok esta semana.",
+    "en": "US Youth Soccer's \"2026 wrapped\" carousel got 3.4 times more likes than usual on that account, and #spotifywrapped and #wrapped are among the most viewed on TikTok this week."
+   },
+   "ejemplos": [
+    {"cuenta": "usyouthsoccer", "enlace": "https://www.instagram.com/p/DggP8bolVuJ/", "likes": 1135, "comentarios": 2}
+   ],
+   "replicar": [
+    {"cuenta": "Juve Miami", "es": "Carrusel \"Juve Miami Wrapped 2026\" con los momentos del año: torneos, entrenamientos y celebraciones, con autorización de las familias.", "en": "\"Juve Miami Wrapped 2026\" carousel with the year's moments: tournaments, training and celebrations, with the families' authorization."},
+    {"cuenta": "Athletum", "es": "Video corto con los números del año de Athletum (sesiones, ejercicios más repetidos) en formato Wrapped.", "en": "Short video with Athletum's numbers of the year (sessions, most repeated drills) in Wrapped format."},
+    {"cuenta": "Juventus Camps", "es": "Resumen de los camps del año con una pantalla por sede, incluida Italy.", "en": "Recap of the year's camps with one screen per location, including Italy."}
+   ]
+  },
+  {
+   "titulo": {"es": "Viaje rumbo al torneo", "en": "Trip to the tournament"},
+   "origen": "instagram",
+   "que_es": {
+    "es": "Reel corto que muestra la llegada o la salida del equipo hacia un torneo importante, con un toque de humor en el texto.",
+    "en": "Short reel showing the team arriving or heading to an important tournament, with a touch of humor in the text."
+   },
+   "dato": {
+    "es": "El reel de llegada al desierto de MLS NEXT tuvo casi 6 veces más me gusta de lo normal en esa cuenta y cerca de 494 mil reproducciones; el del boleto de avión, unas 3 veces más y casi 445 mil reproducciones.",
+    "en": "MLS NEXT's reel arriving in the desert got almost 6 times more likes than usual on that account and about 494 thousand views; the plane ticket one, about 3 times more and almost 445 thousand views."
+   },
+   "ejemplos": [
+    {"cuenta": "mlsnext", "enlace": "https://www.instagram.com/reel/DgbcCyXB04L/", "likes": 20392, "comentarios": 80, "vistas": 494486},
+    {"cuenta": "mlsnext", "enlace": "https://www.instagram.com/reel/DginwUgSNt_/", "likes": 11662, "comentarios": 17, "vistas": 444948}
+   ],
+   "replicar": [
+    {"cuenta": "Juve Miami", "es": "Reel de la salida del equipo hacia un torneo fuera de la ciudad, con una frase corta y divertida, con autorización de las familias.", "en": "Reel of the team heading to an out-of-town tournament, with a short funny caption, with the families' authorization."},
+    {"cuenta": "Juventus Camps", "es": "Reel de la llegada del grupo a Italy con el aeropuerto y el primer vistazo a la sede.", "en": "Reel of the group arriving in Italy with the airport and a first look at the venue."}
+   ]
+  },
+  {
+   "titulo": {"es": "Día de fotos creativo", "en": "Creative photo day"},
+   "origen": "instagram",
+   "que_es": {
+    "es": "Carrusel de las fotos oficiales del grupo con una idea divertida detrás, como posar en una biblioteca, o una frase sobre el brillo dentro y fuera de la cancha.",
+    "en": "Carousel of the group's official photos with a fun idea behind it, like posing in a library, or a line about shining on and off the pitch."
+   },
+   "dato": {
+    "es": "El carrusel del día de fotos en una biblioteca de US Youth Soccer tuvo 2,2 veces más me gusta de lo normal en esa cuenta; el de ECNL Boys sobre brillar dentro y fuera de la cancha, también 2,2 veces más.",
+    "en": "US Youth Soccer's library photo day carousel got 2.2 times more likes than usual on that account; ECNL Boys' carousel about shining on and off the pitch, also 2.2 times more."
+   },
+   "ejemplos": [
+    {"cuenta": "usyouthsoccer", "enlace": "https://www.instagram.com/p/DgiVIkfFfuA/", "likes": 755, "comentarios": 4},
+    {"cuenta": "ecnlboys", "enlace": "https://www.instagram.com/p/DglzBFWlaDo/", "likes": 3754, "comentarios": 10}
+   ],
+   "replicar": [
+    {"cuenta": "Athletum", "es": "Carrusel de fotos del grupo en un lugar inesperado (una biblioteca, un mural) con un juego de palabras.", "en": "Carousel of group photos in an unexpected place (a library, a mural) with a pun."},
+    {"cuenta": "Juve Miami", "es": "Día de fotos de cada equipo con una temática divertida y una frase corta de presentación, con autorización de las familias.", "en": "Photo day for each team with a fun theme and a short intro line, with the families' authorization."}
+   ]
+  },
+  {
+   "titulo": {"es": "Visita con la comunidad", "en": "Community visit"},
+   "origen": "instagram",
+   "que_es": {
+    "es": "Reel de un momento de convivencia en la academia con una institución local, que muestra que el fútbol es para todos.",
+    "en": "Reel of a shared moment at the academy with a local organization, showing that soccer is for everyone."
+   },
+   "dato": {
+    "es": "El reel de Benfica Campus con la visita de una institución local tuvo 3,7 veces más me gusta de lo normal en esa cuenta y más de 84 mil reproducciones.",
+    "en": "Benfica Campus' reel of a local organization's visit got 3.7 times more likes than usual on that account and over 84 thousand views."
+   },
+   "ejemplos": [
+    {"cuenta": "benficacampus", "enlace": "https://www.instagram.com/reel/DgfBpCQSB2X/", "likes": 3437, "comentarios": 36, "vistas": 84014}
+   ],
+   "replicar": [
+    {"cuenta": "Athletum", "es": "Reel de una sesión abierta con una organización local, con juegos para todos los niveles.", "en": "Reel of an open session with a local organization, with games for all levels."},
+    {"cuenta": "Juventus Camps", "es": "Reel de una jornada solidaria del camp, con autorización de las familias.", "en": "Reel of a community day at the camp, with the families' authorization."}
+   ]
+  }
+ ],
+ "tiktok": {
+  "nota": {
+   "es": "Esta semana no hubo lectura del top de deportes; se muestra lo más cercano del top general de EE. UU., con formatos que se pueden adaptar.",
+   "en": "There was no sports top read this week; the closest items from the general U.S. top are shown, with formats that can be adapted."
+  },
+  "items": [
+   {"hashtag": "#wrapped", "tipo": {"es": "Formato", "en": "Format"},
+    "que_es": {"es": "Resúmenes del año en formato Wrapped; llegó al máximo a mitad de semana y va bajando.", "en": "Year recaps in Wrapped format; peaked mid-week and is coming down."},
+    "replicar": {"cuenta": "Juve Miami", "es": "Video corto con el año del grupo en formato Wrapped, con autorización de las familias.", "en": "Short video of the group's year in Wrapped format, with the families' authorization."},
+    "vistas": 63779335, "curva": [0, 8.3, 45.1, 96.6, 100, 84, 76.2]},
+   {"hashtag": "#spotifywrapped", "tipo": {"es": "Formato", "en": "Format"},
+    "que_es": {"es": "El resumen anual de música es lo más visto de la semana; ya pasó el pico pero sigue muy alto.", "en": "The yearly music recap is the most viewed of the week; past its peak but still very high."},
+    "replicar": {"cuenta": "Athletum", "es": "Los ejercicios del año de Athletum como si fueran una lista de canciones más escuchadas.", "en": "Athletum's drills of the year presented like a most-played songs list."},
+    "vistas": 717147432, "curva": [0, 11, 34.4, 96, 100, 83.8, 77.9]},
+   {"hashtag": "#lunchinmycity", "tipo": {"es": "Formato", "en": "Format"},
+    "que_es": {"es": "Videos que muestran qué se almuerza en cada ciudad; va en subida y cerró la semana en su punto más alto.", "en": "Videos showing what people have for lunch in each city; on the rise and ended the week at its highest point."},
+    "replicar": {"cuenta": "Juventus Camps", "es": "Qué almuerza el grupo del camp en Italy, con autorización de las familias.", "en": "What the camp group has for lunch in Italy, with the families' authorization."},
+    "vistas": 315780004, "curva": [0, 2.3, 75.3, 94.4, 96.4, 96.9, 100]}
+  ]
+ }
+}

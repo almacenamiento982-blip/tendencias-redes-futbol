@@ -1,157 +1,179 @@
 {
- "numero": 4,
- "fecha": "2026-11-30",
+ "numero": 5,
+ "fecha": "2026-12-07",
  "resumen": {
-  "es": "Esta semana funcionaron el diario de camps y clinics en el extranjero, los mensajes de gratitud de Thanksgiving, la foto oficial del grupo y la cuenta regresiva al próximo evento.",
-  "en": "This week what worked were diaries of camps and clinics abroad, Thanksgiving gratitude posts, the official group photo and the countdown to the next event."
+  "es": "Esta semana funcionaron el resumen del año estilo \"Wrapped\", el viaje rumbo al torneo, el día de fotos creativo y las visitas con la comunidad.",
+  "en": "This week what worked were the \"Wrapped\"-style year recap, the trip to the tournament, the creative photo day and community visits."
  },
  "tendencias": [
   {
-   "es": "Diario del clinic en el extranjero",
-   "en": "Clinic diary abroad"
+   "es": "Resumen del año tipo Wrapped",
+   "en": "Wrapped-style year recap"
   },
   {
-   "es": "Gratitud y votación de Thanksgiving",
-   "en": "Thanksgiving gratitude and polls"
+   "es": "Viaje rumbo al torneo",
+   "en": "Trip to the tournament"
   },
   {
-   "es": "Foto oficial del grupo",
-   "en": "Official group photo"
+   "es": "Día de fotos creativo",
+   "en": "Creative photo day"
   },
   {
-   "es": "Cuenta regresiva al próximo evento",
-   "en": "Countdown to the next event"
+   "es": "Visita con la comunidad",
+   "en": "Community visit"
   }
  ],
  "replicar": {
   "Athletum": [
    {
-    "es": "Reel corto con la pregunta \"¿cuál es tu plato ideal después del entrenamiento?\" y respuestas de coaches.",
-    "en": "Short reel asking \"what's your ideal plate after training?\" with coaches' answers."
+    "es": "Video corto con los números del año de Athletum (sesiones, ejercicios más repetidos) en formato Wrapped.",
+    "en": "Short video with Athletum's numbers of the year (sessions, most repeated drills) in Wrapped format."
    },
    {
-    "es": "Foto del grupo completo de un entrenamiento con el nombre del programa.",
-    "en": "Photo of the whole group at a training session with the program name."
+    "es": "Carrusel de fotos del grupo en un lugar inesperado (una biblioteca, un mural) con un juego de palabras.",
+    "en": "Carousel of group photos in an unexpected place (a library, a mural) with a pun."
    }
   ],
   "Juve Miami": [
    {
-    "es": "Carrusel de un fin de semana de torneo fuera de la ciudad, con una foto por día.",
-    "en": "Carousel of an out-of-town tournament weekend, one photo per day."
+    "es": "Carrusel \"Juve Miami Wrapped 2026\" con los momentos del año: torneos, entrenamientos y celebraciones, con autorización de las familias.",
+    "en": "\"Juve Miami Wrapped 2026\" carousel with the year's moments: tournaments, training and celebrations, with the families' authorization."
    },
    {
-    "es": "Carrusel de agradecimiento a familias, coaches y árbitros al cierre de la temporada.",
-    "en": "Thank-you carousel to families, coaches and referees at the end of the season."
+    "es": "Reel de la salida del equipo hacia un torneo fuera de la ciudad, con una frase corta y divertida, con autorización de las familias.",
+    "en": "Reel of the team heading to an out-of-town tournament, with a short funny caption, with the families' authorization."
    }
   ],
   "Juventus Camps": [
    {
-    "es": "Carrusel diario del camp en Italy: primer día, estadio y cierre de la semana, con autorización de las familias.",
-    "en": "Daily carousel of the camp in Italy: first day, stadium and end-of-week wrap, with the families' authorization."
+    "es": "Resumen de los camps del año con una pantalla por sede, incluida Italy.",
+    "en": "Recap of the year's camps with one screen per location, including Italy."
    },
    {
-    "es": "Carrusel de cierre del camp con la cuenta regresiva a la próxima edición.",
-    "en": "Camp wrap-up carousel with the countdown to the next edition."
+    "es": "Reel de la llegada del grupo a Italy con el aeropuerto y el primer vistazo a la sede.",
+    "en": "Reel of the group arriving in Italy with the airport and a first look at the venue."
    }
   ]
  },
  "destacadas": [
   {
    "titulo": {
-    "es": "Diario del clinic en el extranjero",
-    "en": "Clinic diary abroad"
+    "es": "Resumen del año tipo Wrapped",
+    "en": "Wrapped-style year recap"
    },
-   "cuenta": "arsenalsoccercamps",
-   "enlace": "https://www.instagram.com/p/DgGDEoFgnlq/",
-   "likes": 184,
-   "comentarios": 3
+   "cuenta": "usyouthsoccer",
+   "enlace": "https://www.instagram.com/p/DggP8bolVuJ/",
+   "likes": 1135,
+   "comentarios": 2
   },
   {
    "titulo": {
-    "es": "Gratitud y votación de Thanksgiving",
-    "en": "Thanksgiving gratitude and polls"
+    "es": "Viaje rumbo al torneo",
+    "en": "Trip to the tournament"
    },
-   "cuenta": "ecnlboys",
-   "enlace": "https://www.instagram.com/reel/DgN1VLwzbBS/",
-   "likes": 3661,
-   "comentarios": 19,
-   "vistas": 167813
+   "cuenta": "mlsnext",
+   "enlace": "https://www.instagram.com/reel/DgbcCyXB04L/",
+   "likes": 20392,
+   "comentarios": 80,
+   "vistas": 494486
   },
   {
    "titulo": {
-    "es": "Foto oficial del grupo",
-    "en": "Official group photo"
+    "es": "Día de fotos creativo",
+    "en": "Creative photo day"
    },
-   "cuenta": "fcbayernpathway",
-   "enlace": "https://www.instagram.com/p/DgU99u_Ed-m/",
-   "likes": 7221,
-   "comentarios": 47
+   "cuenta": "usyouthsoccer",
+   "enlace": "https://www.instagram.com/p/DgiVIkfFfuA/",
+   "likes": 755,
+   "comentarios": 4
   },
   {
    "titulo": {
-    "es": "Cuenta regresiva al próximo evento",
-    "en": "Countdown to the next event"
+    "es": "Visita con la comunidad",
+    "en": "Community visit"
    },
-   "cuenta": "ecnlboys",
-   "enlace": "https://www.instagram.com/p/DgL-1p1lWX1/",
-   "likes": 3235,
-   "comentarios": 0
+   "cuenta": "benficacampus",
+   "enlace": "https://www.instagram.com/reel/DgfBpCQSB2X/",
+   "likes": 3437,
+   "comentarios": 36,
+   "vistas": 84014
   }
  ],
  "auto": true,
  "tiktok": [
   {
-   "hashtag": "#happythanksgiving",
+   "hashtag": "#wrapped",
    "tipo": {
     "es": "Formato",
     "en": "Format"
    },
    "que_es": {
-    "es": "Videos de la fecha de Thanksgiving; llegó al máximo a mitad de semana y ya va bajando.",
-    "en": "Thanksgiving videos; peaked mid-week and is already coming down."
+    "es": "Resúmenes del año en formato Wrapped; llegó al máximo a mitad de semana y va bajando.",
+    "en": "Year recaps in Wrapped format; peaked mid-week and is coming down."
    },
-   "vistas": 331556650,
+   "vistas": 63779335,
    "curva": [
     0,
-    13.5,
-    20.3,
-    46.7,
+    8.3,
+    45.1,
+    96.6,
     100,
-    89.9,
-    44.7
+    84,
+    76.2
    ]
   },
   {
-   "hashtag": "#thanksgiving",
+   "hashtag": "#spotifywrapped",
    "tipo": {
     "es": "Formato",
     "en": "Format"
    },
    "que_es": {
-    "es": "Etiqueta general de la fecha, con muchísimas vistas; también baja tras el pico.",
-    "en": "General tag for the holiday, with huge views; also falling after the peak."
+    "es": "El resumen anual de música es lo más visto de la semana; ya pasó el pico pero sigue muy alto.",
+    "en": "The yearly music recap is the most viewed of the week; past its peak but still very high."
    },
-   "vistas": 3072423617,
+   "vistas": 717147432,
    "curva": [
     0,
-    12,
-    21.6,
-    45.3,
+    11,
+    34.4,
+    96,
     100,
-    82.4,
-    26.1
+    83.8,
+    77.9
+   ]
+  },
+  {
+   "hashtag": "#lunchinmycity",
+   "tipo": {
+    "es": "Formato",
+    "en": "Format"
+   },
+   "que_es": {
+    "es": "Videos que muestran qué se almuerza en cada ciudad; va en subida y cerró la semana en su punto más alto.",
+    "en": "Videos showing what people have for lunch in each city; on the rise and ended the week at its highest point."
+   },
+   "vistas": 315780004,
+   "curva": [
+    0,
+    2.3,
+    75.3,
+    94.4,
+    96.4,
+    96.9,
+    100
    ]
   }
  ],
  "url": "https://almacenamiento982-blip.github.io/tendencias-redes-futbol/",
- "actualizado": "2026-11-30T12:34:38Z",
+ "actualizado": "2026-12-07T12:34:15Z",
  "act_txt": {
-  "es": "lun 30 nov, 7:34 a. m.",
-  "en": "Mon, Nov 30, 7:34 AM"
+  "es": "lun 7 dic, 7:34 a. m.",
+  "en": "Mon, Dec 7, 7:34 AM"
  },
  "prox_txt": {
-  "es": "lun 7 dic, 7:30 a. m.",
-  "en": "Mon, Dec 7, 7:30 AM"
+  "es": "lun 14 dic, 7:30 a. m.",
+  "en": "Mon, Dec 14, 7:30 AM"
  },
- "prox_iso": "2026-12-07T07:30"
+ "prox_iso": "2026-12-14T07:30"
 }
