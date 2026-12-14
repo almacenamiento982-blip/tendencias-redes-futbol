@@ -1,0 +1,110 @@
+{
+ "numero": 6,
+ "fecha": "2026-12-14",
+ "fecha_texto": {"es": "14 de diciembre", "en": "December 14"},
+ "actualizado": "2026-12-14T12:34:31Z",
+ "auto": true,
+ "resumen": {
+  "es": "Esta semana funcionaron el \"un día en la vida\" de un jugador, los exalumnos que destacan, las dedicatorias a una posición y el resumen del torneo en cifras.",
+  "en": "This week what worked were the \"day in the life\" of a player, standout alumni, shout-outs to a position and the tournament recap in numbers."
+ },
+ "tendencias": [
+  {
+   "titulo": {"es": "Un día en la vida", "en": "A day in the life"},
+   "origen": "instagram",
+   "que_es": {
+    "es": "Reel que acompaña a un jugador o jugadora durante su día, desde la preparación y la comida hasta el calentamiento y el partido.",
+    "en": "Reel following a player through their day, from preparation and meals to the warm-up and the match."
+   },
+   "dato": {
+    "es": "Los dos reels de un día en la vida de LFC Miami tuvieron 4,2 y 2,9 veces más me gusta de lo normal en esa cuenta, con más de 13 mil y 10 mil reproducciones.",
+    "en": "LFC Miami's two day-in-the-life reels got 4.2 and 2.9 times more likes than usual on that account, with over 13 thousand and 10 thousand views."
+   },
+   "ejemplos": [
+    {"cuenta": "lfciami", "enlace": "https://www.instagram.com/reel/DgqjCMVSN-c/", "likes": 264, "comentarios": 2, "vistas": 13316},
+    {"cuenta": "lfciami", "enlace": "https://www.instagram.com/reel/DgtS360h2h4/", "likes": 187, "comentarios": 0, "vistas": 10883}
+   ],
+   "replicar": [
+    {"cuenta": "Juve Miami", "es": "Reel de un día de partido de un jugador del equipo: desayuno, viaje, calentamiento y cancha, con autorización de la familia.", "en": "Reel of a team player's game day: breakfast, trip, warm-up and pitch, with the family's authorization."},
+    {"cuenta": "Athletum", "es": "Reel de un día de entrenamiento individual, desde la llegada hasta el último ejercicio.", "en": "Reel of an individual training day, from arrival to the last drill."},
+    {"cuenta": "Juventus Camps", "es": "Reel de un día completo en el camp, de la mañana a la noche, con autorización de las familias.", "en": "Reel of a full day at camp, from morning to night, with the families' authorization."}
+   ]
+  },
+  {
+   "titulo": {"es": "Exalumnos que destacan", "en": "Standout alumni"},
+   "origen": "instagram",
+   "que_es": {
+    "es": "Carrusel que presenta a antiguos jugadores de la academia que están logrando algo importante, como un título o un premio.",
+    "en": "Carousel introducing former academy players who are achieving something important, like a title or an award."
+   },
+   "dato": {
+    "es": "El carrusel de ECNL Boys sobre un exalumno campeón tuvo 4,9 veces más me gusta de lo normal en esa cuenta; el de ECNL Girls con tres exalumnas finalistas de un premio universitario, 2,3 veces más.",
+    "en": "ECNL Boys' carousel about a champion alumnus got 4.9 times more likes than usual on that account; ECNL Girls' carousel with three alumnae who are finalists for a college award got 2.3 times more."
+   },
+   "ejemplos": [
+    {"cuenta": "ecnlboys", "enlace": "https://www.instagram.com/p/Dg3HwuIlV1X/", "likes": 4987, "comentarios": 10},
+    {"cuenta": "ecnlgirls", "enlace": "https://www.instagram.com/p/Dg0-B4aDC3N/", "likes": 3029, "comentarios": 4}
+   ],
+   "replicar": [
+    {"cuenta": "Athletum", "es": "Carrusel con exalumnos que hoy juegan en equipos de secundaria o universidad y lo que trabajaron en la academia.", "en": "Carousel with alumni who now play at high school or college level and what they worked on at the academy."},
+    {"cuenta": "Juve Miami", "es": "Publicación sobre un exjugador del club que avanzó de nivel, con su autorización y la de su familia.", "en": "Post about a former club player who moved up a level, with their authorization and their family's."}
+   ]
+  },
+  {
+   "titulo": {"es": "Dedicatoria a una posición", "en": "Shout-out to a position"},
+   "origen": "instagram",
+   "que_es": {
+    "es": "Carrusel con un mensaje de cariño a una posición o a todo el grupo, como una carta a los porteros o una frase sobre la hermandad del equipo.",
+    "en": "Carousel with a kind message to a position or the whole group, like a letter to the goalkeepers or a line about team sisterhood."
+   },
+   "dato": {
+    "es": "El carrusel de ECNL Girls sobre la hermandad tuvo 2,5 veces más me gusta de lo normal en esa cuenta y la carta a los porteros, 2,1 veces más.",
+    "en": "ECNL Girls' carousel about sisterhood got 2.5 times more likes than usual on that account and the letter to goalkeepers got 2.1 times more."
+   },
+   "ejemplos": [
+    {"cuenta": "ecnlgirls", "enlace": "https://www.instagram.com/p/DgqjzcApR9V/", "likes": 3308, "comentarios": 6},
+    {"cuenta": "ecnlgirls", "enlace": "https://www.instagram.com/p/Dgp3vfDpfqb/", "likes": 2806, "comentarios": 8}
+   ],
+   "replicar": [
+    {"cuenta": "Juve Miami", "es": "Carrusel con una carta corta a los porteros del club, con fotos de entrenamiento y con autorización de las familias.", "en": "Carousel with a short letter to the club's goalkeepers, with training photos and the families' authorization."},
+    {"cuenta": "Athletum", "es": "Carrusel de dedicatoria a quienes entrenan temprano o repiten ejercicios, con fotos del grupo.", "en": "Shout-out carousel to those who train early or repeat drills, with group photos."}
+   ]
+  },
+  {
+   "titulo": {"es": "Torneo en cifras", "en": "Tournament in numbers"},
+   "origen": "instagram",
+   "que_es": {
+    "es": "Carrusel que resume un torneo o evento con números llamativos, como cuántos partidos y cuántos jugadores participaron, y fotos del ambiente.",
+    "en": "Carousel recapping a tournament or event with striking numbers, like how many matches and players took part, and photos of the atmosphere."
+   },
+   "dato": {
+    "es": "Los carruseles de MLS NEXT sobre su evento en el desierto tuvieron 2,5 y 2,1 veces más me gusta de lo normal en esa cuenta.",
+    "en": "MLS NEXT's carousels about its event in the desert got 2.5 and 2.1 times more likes than usual on that account."
+   },
+   "ejemplos": [
+    {"cuenta": "mlsnext", "enlace": "https://www.instagram.com/p/DgsnazJkhu2/", "likes": 9987, "comentarios": 14},
+    {"cuenta": "mlsnext", "enlace": "https://www.instagram.com/p/DgokuTDGNp6/", "likes": 8505, "comentarios": 11}
+   ],
+   "replicar": [
+    {"cuenta": "Juventus Camps", "es": "Carrusel de cierre del camp con números (jugadores, sedes, partidos, incluida Italy) y fotos de cada día.", "en": "Camp wrap-up carousel with numbers (players, locations, matches, including Italy) and photos of each day."},
+    {"cuenta": "Juve Miami", "es": "Resumen de un torneo del club: partidos jugados, goles del equipo y mejores momentos, con autorización de las familias.", "en": "Recap of a club tournament: matches played, team goals and best moments, with the families' authorization."}
+   ]
+  }
+ ],
+ "tiktok": {
+  "nota": {
+   "es": "Esta semana no hubo lectura del top de deportes y el top general trae poco que se pueda adaptar; se muestra lo más cercano.",
+   "en": "There was no sports top read this week and the general top has little that can be adapted; the closest items are shown."
+  },
+  "items": [
+   {"hashtag": "#justgolive", "tipo": {"es": "Formato", "en": "Format"},
+    "que_es": {"es": "Invitación a hacer transmisiones en vivo; se mantiene en lo más alto de la semana, casi sin variación.", "en": "Invitation to go live; it stays at the top of the week with almost no change."},
+    "replicar": {"cuenta": "Athletum", "es": "Transmisión en vivo corta de un ejercicio o reto del día, con preguntas de las familias.", "en": "Short live stream of a drill or challenge of the day, with questions from families."},
+    "vistas": 23912272, "curva": [0, 80.2, 97.3, 100, 97.5, 97.4, 98.7]},
+   {"hashtag": "#punchthemonkey", "tipo": {"es": "Formato", "en": "Format"},
+    "que_es": {"es": "Tema viral con un peluche de mono que llegó a su punto más alto al final de la semana; va en subida fuerte.", "en": "Viral topic with a plush monkey that hit its peak at the end of the week; strongly on the rise."},
+    "replicar": {"cuenta": "Juve Miami", "es": "Video corto con una mascota o peluche del equipo que \"acompaña\" el entrenamiento, con autorización de las familias.", "en": "Short video with a team mascot or plush that \"joins\" training, with the families' authorization."},
+    "vistas": 58238169, "curva": [0, 1.9, 0.9, 5.2, 11.6, 100, 96]}
+  ]
+ }
+}
