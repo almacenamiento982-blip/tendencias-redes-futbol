@@ -1,0 +1,215 @@
+{
+ "numero": 7,
+ "fecha": "2026-12-21",
+ "fecha_texto": {
+  "es": "21 de diciembre",
+  "en": "December 21"
+ },
+ "actualizado": "2026-12-21T12:34:07Z",
+ "auto": true,
+ "resumen": {
+  "es": "Esta semana funcionaron los clips cortos de goles de una academia, las convocatorias abiertas, los compromisos universitarios y los detrás de cámaras con el jugador o el coach.",
+  "en": "This week what worked were short goal clips from an academy, open calls, college commitments and behind-the-scenes pieces with a player or coach."
+ },
+ "tendencias": [
+  {
+   "titulo": {
+    "es": "Goles en clips cortos",
+    "en": "Short goal clips"
+   },
+   "origen": "instagram",
+   "que_es": {
+    "es": "Reel de pocos segundos con la jugada del gol y una frase corta, sin explicaciones largas.",
+    "en": "A reel of a few seconds with the goal play and a short caption, no long explanations."
+   },
+   "dato": {
+    "es": "Los clips de gol de Benfica Campus tuvieron 4,6 y 2,3 veces más me gusta de lo normal en esa cuenta, con casi 119 mil reproducciones el mejor.",
+    "en": "Benfica Campus goal clips got 4.6 and 2.3 times more likes than usual on that account, the best with almost 119 thousand views."
+   },
+   "ejemplos": [
+    {
+     "cuenta": "benficacampus",
+     "enlace": "https://www.instagram.com/reel/Dg97N8PvHvj/",
+     "likes": 5760,
+     "comentarios": 8,
+     "vistas": 118796
+    },
+    {
+     "cuenta": "benficacampus",
+     "enlace": "https://www.instagram.com/reel/Dg9xAbfNhkr/",
+     "likes": 2907,
+     "comentarios": 9,
+     "vistas": 50775
+    }
+   ],
+   "replicar": [
+    {
+     "cuenta": "Juve Miami",
+     "es": "Clip de 10 segundos con el mejor gol o asistencia del fin de semana, con autorización de las familias.",
+     "en": "10-second clip of the weekend's best goal or assist, with the families' authorization."
+    },
+    {
+     "cuenta": "Athletum",
+     "es": "Clip corto de un remate o ejercicio de definición bien ejecutado en la sesión.",
+     "en": "Short clip of a well-executed shot or finishing drill from the session."
+    }
+   ]
+  },
+  {
+   "titulo": {
+    "es": "Convocatoria abierta",
+    "en": "Open call"
+   },
+   "origen": "instagram",
+   "que_es": {
+    "es": "Publicación que invita a aplicar a un programa o prueba, con la fecha límite bien visible.",
+    "en": "A post inviting people to apply to a program or tryout, with the deadline clearly shown."
+   },
+   "dato": {
+    "es": "La convocatoria del FC Bayern Pathway tuvo 3,5 veces más me gusta de lo normal en esa cuenta, con más de 5.700 me gusta.",
+    "en": "The FC Bayern Pathway call got 3.5 times more likes than usual on that account, with over 5,700 likes."
+   },
+   "ejemplos": [
+    {
+     "cuenta": "fcbayernpathway",
+     "enlace": "https://www.instagram.com/p/DhDWIzAxskH/",
+     "likes": 5704,
+     "comentarios": 21,
+     "vistas": null
+    }
+   ],
+   "replicar": [
+    {
+     "cuenta": "Juventus Camps",
+     "es": "Publicación con fechas y cupos de los próximos camps y una fecha límite de inscripción.",
+     "en": "Post with dates and spots for the upcoming camps and a registration deadline."
+    },
+    {
+     "cuenta": "Athletum",
+     "es": "Aviso de cupos abiertos para el próximo ciclo de entrenamiento individual.",
+     "en": "Notice of open spots for the next individual training cycle."
+    }
+   ]
+  },
+  {
+   "titulo": {
+    "es": "Compromisos universitarios",
+    "en": "College commitments"
+   },
+   "origen": "instagram",
+   "que_es": {
+    "es": "Carrusel que celebra a las jugadoras y jugadores que firman con una universidad, con invitación a compartir más casos.",
+    "en": "A carousel celebrating players who commit to a college, inviting others to share theirs."
+   },
+   "dato": {
+    "es": "Los carruseles de compromisos de ECNL tuvieron 4,3 y 2,5 veces más me gusta de lo normal en esas cuentas.",
+    "en": "ECNL's commitment carousels got 4.3 and 2.5 times more likes than usual on those accounts."
+   },
+   "ejemplos": [
+    {
+     "cuenta": "ecnlgirls",
+     "enlace": "https://www.instagram.com/p/Dg80VQ_Jewr/",
+     "likes": 5918,
+     "comentarios": 10,
+     "vistas": null
+    },
+    {
+     "cuenta": "ecnlboys",
+     "enlace": "https://www.instagram.com/p/Dg80nmGjAQ5/",
+     "likes": 2954,
+     "comentarios": 9,
+     "vistas": null
+    }
+   ],
+   "replicar": [
+    {
+     "cuenta": "Juve Miami",
+     "es": "Carrusel con los exalumnos que siguen su camino en la universidad, con autorización de las familias.",
+     "en": "Carousel of alumni continuing their path in college, with the families' authorization."
+    },
+    {
+     "cuenta": "Athletum",
+     "es": "Historia de un jugador entrenado que logró un paso importante, contada con permiso de la familia.",
+     "en": "Story of a trained player who reached an important milestone, shared with the family's permission."
+    }
+   ]
+  },
+  {
+   "titulo": {
+    "es": "Detrás de cámaras con coach",
+    "en": "Coach behind the scenes"
+   },
+   "origen": "instagram",
+   "que_es": {
+    "es": "Reel donde un jugador muestra su espacio o un coach cuenta cómo vivió una experiencia de entrenamiento.",
+    "en": "A reel where a player shows their space or a coach tells how a training experience went."
+   },
+   "dato": {
+    "es": "El reel del espacio de un jugador en Benfica Campus tuvo 2,4 veces más me gusta de lo normal, y el del coach de Real Madrid Camps USA 2 veces, en sus cuentas.",
+    "en": "Benfica Campus's reel of a player's space got 2.4 times more likes than usual, and Real Madrid Camps USA's coach reel 2 times, on their accounts."
+   },
+   "ejemplos": [
+    {
+     "cuenta": "benficacampus",
+     "enlace": "https://www.instagram.com/reel/Dg8HYjKFmnz/",
+     "likes": 3014,
+     "comentarios": 17,
+     "vistas": 76821
+    },
+    {
+     "cuenta": "rmfcampsusa",
+     "enlace": "https://www.instagram.com/reel/Dg8j5qsoYNI/",
+     "likes": 83,
+     "comentarios": 11,
+     "vistas": 2274
+    }
+   ],
+   "replicar": [
+    {
+     "cuenta": "Juventus Camps",
+     "es": "Entrevista corta a un coach sobre lo que vivieron los participantes en el camp, con autorización de las familias.",
+     "en": "Short interview with a coach about what participants experienced at camp, with the families' authorization."
+    },
+    {
+     "cuenta": "Juve Miami",
+     "es": "Recorrido por el vestuario o el bolso del equipo antes del partido, con autorización de las familias.",
+     "en": "Tour of the locker room or the team bag before the match, with the families' authorization."
+    }
+   ]
+  }
+ ],
+ "tiktok": {
+  "nota": {
+   "es": "Esta semana no hubo lectura del top de deportes y el top general trae poco que se pueda adaptar; se muestra lo más cercano.",
+   "en": "There was no sports top read this week and the general top has little that can be adapted; the closest item is shown."
+  },
+  "items": [
+   {
+    "hashtag": "#livemonetization",
+    "tipo": {
+     "es": "Formato",
+     "en": "Format"
+    },
+    "que_es": {
+     "es": "Tema sobre transmisiones en vivo; llegó alto a mitad de semana y se mantiene casi sin variación.",
+     "en": "Topic about live streams; it peaked mid-week and holds with almost no change."
+    },
+    "replicar": {
+     "cuenta": "Athletum",
+     "es": "Transmisión en vivo corta de un ejercicio del día, con preguntas de las familias.",
+     "en": "Short live stream of the drill of the day, with questions from families."
+    },
+    "vistas": 27507378,
+    "curva": [
+     0,
+     79.6,
+     100,
+     96.2,
+     94,
+     92.1,
+     93.5
+    ]
+   }
+  ]
+ }
+}

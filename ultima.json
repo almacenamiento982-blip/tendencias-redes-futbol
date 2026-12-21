@@ -1,157 +1,137 @@
 {
- "numero": 6,
- "fecha": "2026-12-14",
+ "numero": 7,
+ "fecha": "2026-12-21",
  "resumen": {
-  "es": "Esta semana funcionaron el \"un día en la vida\" de un jugador, los exalumnos que destacan, las dedicatorias a una posición y el resumen del torneo en cifras.",
-  "en": "This week what worked were the \"day in the life\" of a player, standout alumni, shout-outs to a position and the tournament recap in numbers."
+  "es": "Esta semana funcionaron los clips cortos de goles de una academia, las convocatorias abiertas, los compromisos universitarios y los detrás de cámaras con el jugador o el coach.",
+  "en": "This week what worked were short goal clips from an academy, open calls, college commitments and behind-the-scenes pieces with a player or coach."
  },
  "tendencias": [
   {
-   "es": "Un día en la vida",
-   "en": "A day in the life"
+   "es": "Goles en clips cortos",
+   "en": "Short goal clips"
   },
   {
-   "es": "Exalumnos que destacan",
-   "en": "Standout alumni"
+   "es": "Convocatoria abierta",
+   "en": "Open call"
   },
   {
-   "es": "Dedicatoria a una posición",
-   "en": "Shout-out to a position"
+   "es": "Compromisos universitarios",
+   "en": "College commitments"
   },
   {
-   "es": "Torneo en cifras",
-   "en": "Tournament in numbers"
+   "es": "Detrás de cámaras con coach",
+   "en": "Coach behind the scenes"
   }
  ],
  "replicar": {
   "Athletum": [
    {
-    "es": "Reel de un día de entrenamiento individual, desde la llegada hasta el último ejercicio.",
-    "en": "Reel of an individual training day, from arrival to the last drill."
+    "es": "Clip corto de un remate o ejercicio de definición bien ejecutado en la sesión.",
+    "en": "Short clip of a well-executed shot or finishing drill from the session."
    },
    {
-    "es": "Carrusel con exalumnos que hoy juegan en equipos de secundaria o universidad y lo que trabajaron en la academia.",
-    "en": "Carousel with alumni who now play at high school or college level and what they worked on at the academy."
+    "es": "Aviso de cupos abiertos para el próximo ciclo de entrenamiento individual.",
+    "en": "Notice of open spots for the next individual training cycle."
    }
   ],
   "Juve Miami": [
    {
-    "es": "Reel de un día de partido de un jugador del equipo: desayuno, viaje, calentamiento y cancha, con autorización de la familia.",
-    "en": "Reel of a team player's game day: breakfast, trip, warm-up and pitch, with the family's authorization."
+    "es": "Clip de 10 segundos con el mejor gol o asistencia del fin de semana, con autorización de las familias.",
+    "en": "10-second clip of the weekend's best goal or assist, with the families' authorization."
    },
    {
-    "es": "Publicación sobre un exjugador del club que avanzó de nivel, con su autorización y la de su familia.",
-    "en": "Post about a former club player who moved up a level, with their authorization and their family's."
+    "es": "Carrusel con los exalumnos que siguen su camino en la universidad, con autorización de las familias.",
+    "en": "Carousel of alumni continuing their path in college, with the families' authorization."
    }
   ],
   "Juventus Camps": [
    {
-    "es": "Reel de un día completo en el camp, de la mañana a la noche, con autorización de las familias.",
-    "en": "Reel of a full day at camp, from morning to night, with the families' authorization."
+    "es": "Publicación con fechas y cupos de los próximos camps y una fecha límite de inscripción.",
+    "en": "Post with dates and spots for the upcoming camps and a registration deadline."
    },
    {
-    "es": "Carrusel de cierre del camp con números (jugadores, sedes, partidos, incluida Italy) y fotos de cada día.",
-    "en": "Camp wrap-up carousel with numbers (players, locations, matches, including Italy) and photos of each day."
+    "es": "Entrevista corta a un coach sobre lo que vivieron los participantes en el camp, con autorización de las familias.",
+    "en": "Short interview with a coach about what participants experienced at camp, with the families' authorization."
    }
   ]
  },
  "destacadas": [
   {
    "titulo": {
-    "es": "Un día en la vida",
-    "en": "A day in the life"
+    "es": "Goles en clips cortos",
+    "en": "Short goal clips"
    },
-   "cuenta": "lfciami",
-   "enlace": "https://www.instagram.com/reel/DgqjCMVSN-c/",
-   "likes": 264,
-   "comentarios": 2,
-   "vistas": 13316
+   "cuenta": "benficacampus",
+   "enlace": "https://www.instagram.com/reel/Dg97N8PvHvj/",
+   "likes": 5760,
+   "comentarios": 8,
+   "vistas": 118796
   },
   {
    "titulo": {
-    "es": "Exalumnos que destacan",
-    "en": "Standout alumni"
+    "es": "Convocatoria abierta",
+    "en": "Open call"
    },
-   "cuenta": "ecnlboys",
-   "enlace": "https://www.instagram.com/p/Dg3HwuIlV1X/",
-   "likes": 4987,
+   "cuenta": "fcbayernpathway",
+   "enlace": "https://www.instagram.com/p/DhDWIzAxskH/",
+   "likes": 5704,
+   "comentarios": 21
+  },
+  {
+   "titulo": {
+    "es": "Compromisos universitarios",
+    "en": "College commitments"
+   },
+   "cuenta": "ecnlgirls",
+   "enlace": "https://www.instagram.com/p/Dg80VQ_Jewr/",
+   "likes": 5918,
    "comentarios": 10
   },
   {
    "titulo": {
-    "es": "Dedicatoria a una posición",
-    "en": "Shout-out to a position"
+    "es": "Detrás de cámaras con coach",
+    "en": "Coach behind the scenes"
    },
-   "cuenta": "ecnlgirls",
-   "enlace": "https://www.instagram.com/p/DgqjzcApR9V/",
-   "likes": 3308,
-   "comentarios": 6
-  },
-  {
-   "titulo": {
-    "es": "Torneo en cifras",
-    "en": "Tournament in numbers"
-   },
-   "cuenta": "mlsnext",
-   "enlace": "https://www.instagram.com/p/DgsnazJkhu2/",
-   "likes": 9987,
-   "comentarios": 14
+   "cuenta": "benficacampus",
+   "enlace": "https://www.instagram.com/reel/Dg8HYjKFmnz/",
+   "likes": 3014,
+   "comentarios": 17,
+   "vistas": 76821
   }
  ],
  "auto": true,
  "tiktok": [
   {
-   "hashtag": "#justgolive",
+   "hashtag": "#livemonetization",
    "tipo": {
     "es": "Formato",
     "en": "Format"
    },
    "que_es": {
-    "es": "Invitación a hacer transmisiones en vivo; se mantiene en lo más alto de la semana, casi sin variación.",
-    "en": "Invitation to go live; it stays at the top of the week with almost no change."
+    "es": "Tema sobre transmisiones en vivo; llegó alto a mitad de semana y se mantiene casi sin variación.",
+    "en": "Topic about live streams; it peaked mid-week and holds with almost no change."
    },
-   "vistas": 23912272,
+   "vistas": 27507378,
    "curva": [
     0,
-    80.2,
-    97.3,
+    79.6,
     100,
-    97.5,
-    97.4,
-    98.7
-   ]
-  },
-  {
-   "hashtag": "#punchthemonkey",
-   "tipo": {
-    "es": "Formato",
-    "en": "Format"
-   },
-   "que_es": {
-    "es": "Tema viral con un peluche de mono que llegó a su punto más alto al final de la semana; va en subida fuerte.",
-    "en": "Viral topic with a plush monkey that hit its peak at the end of the week; strongly on the rise."
-   },
-   "vistas": 58238169,
-   "curva": [
-    0,
-    1.9,
-    0.9,
-    5.2,
-    11.6,
-    100,
-    96
+    96.2,
+    94,
+    92.1,
+    93.5
    ]
   }
  ],
  "url": "https://almacenamiento982-blip.github.io/tendencias-redes-futbol/",
- "actualizado": "2026-12-14T12:34:31Z",
+ "actualizado": "2026-12-21T12:34:07Z",
  "act_txt": {
-  "es": "lun 14 dic, 7:34 a. m.",
-  "en": "Mon, Dec 14, 7:34 AM"
+  "es": "lun 21 dic, 7:34 a. m.",
+  "en": "Mon, Dec 21, 7:34 AM"
  },
  "prox_txt": {
-  "es": "lun 21 dic, 7:30 a. m.",
-  "en": "Mon, Dec 21, 7:30 AM"
+  "es": "lun 28 dic, 7:30 a. m.",
+  "en": "Mon, Dec 28, 7:30 AM"
  },
- "prox_iso": "2026-12-21T07:30"
+ "prox_iso": "2026-12-28T07:30"
 }
