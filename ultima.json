@@ -1,137 +1,142 @@
 {
- "numero": 7,
- "fecha": "2026-12-21",
+ "numero": 8,
+ "fecha": "2026-12-28",
  "resumen": {
-  "es": "Esta semana funcionaron los clips cortos de goles de una academia, las convocatorias abiertas, los compromisos universitarios y los detrás de cámaras con el jugador o el coach.",
-  "en": "This week what worked were short goal clips from an academy, open calls, college commitments and behind-the-scenes pieces with a player or coach."
+  "es": "Esta semana funcionaron el saludo de fiestas con una pregunta para la comunidad, el resumen de una experiencia de camp con porteros y los exalumnos de regreso en el protagonismo.",
+  "en": "This week what worked were a holiday greeting with a question for the community, a recap of a goalkeeper camp experience and alumni back in the spotlight."
  },
  "tendencias": [
   {
-   "es": "Goles en clips cortos",
-   "en": "Short goal clips"
+   "es": "Saludo de fiestas con pregunta",
+   "en": "Holiday greeting with a question"
   },
   {
-   "es": "Convocatoria abierta",
-   "en": "Open call"
+   "es": "Resumen de experiencia de camp",
+   "en": "Camp experience recap"
   },
   {
-   "es": "Compromisos universitarios",
-   "en": "College commitments"
-  },
-  {
-   "es": "Detrás de cámaras con coach",
-   "en": "Coach behind the scenes"
+   "es": "Exalumnos en protagonismo",
+   "en": "Alumni in the spotlight"
   }
  ],
  "replicar": {
   "Athletum": [
    {
-    "es": "Clip corto de un remate o ejercicio de definición bien ejecutado en la sesión.",
-    "en": "Short clip of a well-executed shot or finishing drill from the session."
+    "es": "Publicación de fin de año que agradece a las familias y pregunta qué les gustaría ver en los entrenamientos del próximo año.",
+    "en": "Year-end post thanking families and asking what they would like to see in next year's training."
    },
    {
-    "es": "Aviso de cupos abiertos para el próximo ciclo de entrenamiento individual.",
-    "en": "Notice of open spots for the next individual training cycle."
+    "es": "Resumen en fotos de una sesión especial de porteros o de definición, con permiso de las familias.",
+    "en": "Photo recap of a special goalkeeper or finishing session, with the families' permission."
    }
   ],
   "Juve Miami": [
    {
-    "es": "Clip de 10 segundos con el mejor gol o asistencia del fin de semana, con autorización de las familias.",
-    "en": "10-second clip of the weekend's best goal or assist, with the families' authorization."
+    "es": "Carrusel de fin de año con fotos del equipo y la pregunta “¿cuál es tu meta futbolera para el próximo año?”, con autorización de las familias.",
+    "en": "Year-end carousel with team photos and the question “what is your soccer goal for next year?”, with the families' authorization."
    },
    {
-    "es": "Carrusel con los exalumnos que siguen su camino en la universidad, con autorización de las familias.",
-    "en": "Carousel of alumni continuing their path in college, with the families' authorization."
+    "es": "Partido de exalumnos en las vacaciones, con carrusel de fotos del reencuentro y autorización de las familias.",
+    "en": "Alumni match during the break, with a photo carousel of the reunion and the families' authorization."
    }
   ],
   "Juventus Camps": [
    {
-    "es": "Publicación con fechas y cupos de los próximos camps y una fecha límite de inscripción.",
-    "en": "Post with dates and spots for the upcoming camps and a registration deadline."
+    "es": "Carrusel “en la piel de un participante” con los momentos del día de camp, con autorización de las familias.",
+    "en": "“In a participant's shoes” carousel with the moments of a camp day, with the families' authorization."
    },
    {
-    "es": "Entrevista corta a un coach sobre lo que vivieron los participantes en el camp, con autorización de las familias.",
-    "en": "Short interview with a coach about what participants experienced at camp, with the families' authorization."
+    "es": "Carrusel con antiguos participantes que hoy siguen en el fútbol, con permiso de ellos y sus familias.",
+    "en": "Carousel of former participants who are still in soccer today, with their and their families' permission."
    }
   ]
  },
  "destacadas": [
   {
    "titulo": {
-    "es": "Goles en clips cortos",
-    "en": "Short goal clips"
+    "es": "Saludo de fiestas con pregunta",
+    "en": "Holiday greeting with a question"
    },
-   "cuenta": "benficacampus",
-   "enlace": "https://www.instagram.com/reel/Dg97N8PvHvj/",
-   "likes": 5760,
-   "comentarios": 8,
-   "vistas": 118796
-  },
-  {
-   "titulo": {
-    "es": "Convocatoria abierta",
-    "en": "Open call"
-   },
-   "cuenta": "fcbayernpathway",
-   "enlace": "https://www.instagram.com/p/DhDWIzAxskH/",
-   "likes": 5704,
-   "comentarios": 21
-  },
-  {
-   "titulo": {
-    "es": "Compromisos universitarios",
-    "en": "College commitments"
-   },
-   "cuenta": "ecnlgirls",
-   "enlace": "https://www.instagram.com/p/Dg80VQ_Jewr/",
-   "likes": 5918,
+   "cuenta": "barcaacademyus",
+   "enlace": "https://www.instagram.com/p/DhW-lpRgLIM/",
+   "likes": 3931,
    "comentarios": 10
   },
   {
    "titulo": {
-    "es": "Detrás de cámaras con coach",
-    "en": "Coach behind the scenes"
+    "es": "Resumen de experiencia de camp",
+    "en": "Camp experience recap"
    },
    "cuenta": "benficacampus",
-   "enlace": "https://www.instagram.com/reel/Dg8HYjKFmnz/",
-   "likes": 3014,
-   "comentarios": 17,
-   "vistas": 76821
+   "enlace": "https://www.instagram.com/p/DhQpuHhB3rp/",
+   "likes": 5131,
+   "comentarios": 24
+  },
+  {
+   "titulo": {
+    "es": "Exalumnos en protagonismo",
+    "en": "Alumni in the spotlight"
+   },
+   "cuenta": "fcbayernpathway",
+   "enlace": "https://www.instagram.com/p/DhdMXiWkWtf/",
+   "likes": 11334,
+   "comentarios": 194
   }
  ],
  "auto": true,
  "tiktok": [
   {
-   "hashtag": "#livemonetization",
+   "hashtag": "#christmashaul",
    "tipo": {
     "es": "Formato",
     "en": "Format"
    },
    "que_es": {
-    "es": "Tema sobre transmisiones en vivo; llegó alto a mitad de semana y se mantiene casi sin variación.",
-    "en": "Topic about live streams; it peaked mid-week and holds with almost no change."
+    "es": "Videos de regalos recibidos; sube fuerte y se mantiene alto al cierre de la semana.",
+    "en": "Videos of gifts received; it rose strongly and holds high at the end of the week."
    },
-   "vistas": 27507378,
+   "vistas": 511688530,
    "curva": [
     0,
-    79.6,
+    7.4,
+    7.1,
+    14.5,
+    35.1,
     100,
-    96.2,
-    94,
-    92.1,
-    93.5
+    95.7
+   ]
+  },
+  {
+   "hashtag": "#christmaseve",
+   "tipo": {
+    "es": "Formato",
+    "en": "Format"
+   },
+   "que_es": {
+    "es": "Videos de la víspera de Navidad; llegó a su punto máximo y ya baja.",
+    "en": "Christmas Eve videos; it hit its peak and is now declining."
+   },
+   "vistas": 499788652,
+   "curva": [
+    0,
+    6.7,
+    10.8,
+    37.2,
+    96.7,
+    100,
+    52.4
    ]
   }
  ],
  "url": "https://almacenamiento982-blip.github.io/tendencias-redes-futbol/",
- "actualizado": "2026-12-21T12:34:07Z",
+ "actualizado": "2026-12-28T12:34:26Z",
  "act_txt": {
-  "es": "lun 21 dic, 7:34 a. m.",
-  "en": "Mon, Dec 21, 7:34 AM"
+  "es": "lun 28 dic, 7:34 a. m.",
+  "en": "Mon, Dec 28, 7:34 AM"
  },
  "prox_txt": {
-  "es": "lun 28 dic, 7:30 a. m.",
-  "en": "Mon, Dec 28, 7:30 AM"
+  "es": "lun 4 ene, 7:30 a. m.",
+  "en": "Mon, Jan 4, 7:30 AM"
  },
- "prox_iso": "2026-12-28T07:30"
+ "prox_iso": "2027-01-04T07:30"
 }

@@ -1,0 +1,74 @@
+{
+ "numero": 8,
+ "fecha": "2026-12-28",
+ "fecha_texto": {"es": "28 de diciembre", "en": "December 28"},
+ "actualizado": "2026-12-28T12:34:26Z",
+ "auto": true,
+ "resumen": {
+  "es": "Esta semana funcionaron el saludo de fiestas con una pregunta para la comunidad, el resumen de una experiencia de camp con porteros y los exalumnos de regreso en el protagonismo.",
+  "en": "This week what worked were a holiday greeting with a question for the community, a recap of a goalkeeper camp experience and alumni back in the spotlight."
+ },
+ "tendencias": [
+  {
+   "titulo": {"es": "Saludo de fiestas con pregunta", "en": "Holiday greeting with a question"},
+   "origen": "instagram",
+   "que_es": {"es": "Carrusel con un saludo navideño de la academia y una pregunta para que la comunidad responda en los comentarios.", "en": "A carousel with the academy's holiday greeting and a question for the community to answer in the comments."},
+   "dato": {"es": "El saludo de Barça Academy US tuvo casi 20 veces más me gusta de lo normal en esa cuenta, con más de 3.900 me gusta.", "en": "Barça Academy US's greeting got almost 20 times more likes than usual on that account, with over 3,900 likes."},
+   "ejemplos": [
+    {"cuenta": "barcaacademyus", "enlace": "https://www.instagram.com/p/DhW-lpRgLIM/", "likes": 3931, "comentarios": 10, "vistas": null}
+   ],
+   "replicar": [
+    {"cuenta": "Juve Miami", "es": "Carrusel de fin de año con fotos del equipo y la pregunta \u201c\u00bfcu\u00e1l es tu meta futbolera para el pr\u00f3ximo a\u00f1o?\u201d, con autorizaci\u00f3n de las familias.", "en": "Year-end carousel with team photos and the question \u201cwhat is your soccer goal for next year?\u201d, with the families' authorization."},
+    {"cuenta": "Athletum", "es": "Publicaci\u00f3n de fin de a\u00f1o que agradece a las familias y pregunta qu\u00e9 les gustar\u00eda ver en los entrenamientos del pr\u00f3ximo a\u00f1o.", "en": "Year-end post thanking families and asking what they would like to see in next year's training."}
+   ]
+  },
+  {
+   "titulo": {"es": "Resumen de experiencia de camp", "en": "Camp experience recap"},
+   "origen": "instagram",
+   "que_es": {"es": "Carrusel que cuenta c\u00f3mo se vivi\u00f3 una experiencia especial, por ejemplo un camp de porteros, desde el punto de vista del participante.", "en": "A carousel telling how a special experience, such as a goalkeeper camp, was lived from the participant's point of view."},
+   "dato": {"es": "El resumen del Goalkeeper Experience de Benfica Campus tuvo 3,9 veces m\u00e1s me gusta de lo normal en esa cuenta, con m\u00e1s de 5.100 me gusta.", "en": "Benfica Campus's Goalkeeper Experience recap got 3.9 times more likes than usual on that account, with over 5,100 likes."},
+   "ejemplos": [
+    {"cuenta": "benficacampus", "enlace": "https://www.instagram.com/p/DhQpuHhB3rp/", "likes": 5131, "comentarios": 24, "vistas": null}
+   ],
+   "replicar": [
+    {"cuenta": "Juventus Camps", "es": "Carrusel \u201cen la piel de un participante\u201d con los momentos del d\u00eda de camp, con autorizaci\u00f3n de las familias.", "en": "\u201cIn a participant's shoes\u201d carousel with the moments of a camp day, with the families' authorization."},
+    {"cuenta": "Athletum", "es": "Resumen en fotos de una sesi\u00f3n especial de porteros o de definici\u00f3n, con permiso de las familias.", "en": "Photo recap of a special goalkeeper or finishing session, with the families' permission."}
+   ]
+  },
+  {
+   "titulo": {"es": "Exalumnos en protagonismo", "en": "Alumni in the spotlight"},
+   "origen": "instagram",
+   "que_es": {"es": "Carrusel que muestra a exjugadores del programa, ya sea en un partido de reencuentro o representando al programa en otro escenario.", "en": "A carousel showing former players of the program, either at a reunion match or representing the program elsewhere."},
+   "dato": {"es": "El carrusel de exalumnos del FC Bayern Pathway tuvo 8 veces m\u00e1s me gusta de lo normal en esa cuenta, y el partido de exalumnos de LFC International Academy Miami 2,6 veces en la suya.", "en": "FC Bayern Pathway's alumni carousel got 8 times more likes than usual on that account, and the alumni match from LFC International Academy Miami 2.6 times on theirs."},
+   "ejemplos": [
+    {"cuenta": "fcbayernpathway", "enlace": "https://www.instagram.com/p/DhdMXiWkWtf/", "likes": 11334, "comentarios": 194, "vistas": null},
+    {"cuenta": "lfciami", "enlace": "https://www.instagram.com/p/DhTDC6sEQaz/", "likes": 173, "comentarios": 0, "vistas": null}
+   ],
+   "replicar": [
+    {"cuenta": "Juve Miami", "es": "Partido de exalumnos en las vacaciones, con carrusel de fotos del reencuentro y autorizaci\u00f3n de las familias.", "en": "Alumni match during the break, with a photo carousel of the reunion and the families' authorization."},
+    {"cuenta": "Juventus Camps", "es": "Carrusel con antiguos participantes que hoy siguen en el f\u00fatbol, con permiso de ellos y sus familias.", "en": "Carousel of former participants who are still in soccer today, with their and their families' permission."}
+   ]
+  }
+ ],
+ "tiktok": {
+  "nota": {"es": "Esta semana no hubo lectura del top de deportes y el top general trae poco de f\u00fatbol; se muestra lo m\u00e1s cercano, de temporada de fiestas.", "en": "There was no sports top read this week and the general top has little soccer; the closest items are shown, all holiday-season."},
+  "items": [
+   {
+    "hashtag": "#christmashaul",
+    "tipo": {"es": "Formato", "en": "Format"},
+    "que_es": {"es": "Videos de regalos recibidos; sube fuerte y se mantiene alto al cierre de la semana.", "en": "Videos of gifts received; it rose strongly and holds high at the end of the week."},
+    "replicar": {"cuenta": "Athletum", "es": "Video corto abriendo regalos de f\u00fatbol (balones, guantes, camisetas) para dar ideas de fin de a\u00f1o a las familias.", "en": "Short video opening soccer gifts (balls, gloves, jerseys) to give families year-end ideas."},
+    "vistas": 511688530,
+    "curva": [0, 7.4, 7.1, 14.5, 35.1, 100, 95.7]
+   },
+   {
+    "hashtag": "#christmaseve",
+    "tipo": {"es": "Formato", "en": "Format"},
+    "que_es": {"es": "Videos de la v\u00edspera de Navidad; lleg\u00f3 a su punto m\u00e1ximo y ya baja.", "en": "Christmas Eve videos; it hit its peak and is now declining."},
+    "replicar": {"cuenta": "Juve Miami", "es": "Video del equipo con un saludo de fiestas y un reto corto con el bal\u00f3n, con autorizaci\u00f3n de las familias.", "en": "Team video with a holiday greeting and a short ball challenge, with the families' authorization."},
+    "vistas": 499788652,
+    "curva": [0, 6.7, 10.8, 37.2, 96.7, 100, 52.4]
+   }
+  ]
+ }
+}
